@@ -2,9 +2,9 @@
 
 Setup:
 * Sitecore 8.2 Update 4
-** Sitename: agency
-** Host: agency.local
-** Location: agency
+  * Sitename: agency
+  * Host: agency.local
+  * Location: agency
 * Download git repository
 * npm install
 * gulp
@@ -20,11 +20,11 @@ Watchers:
 * Model
 * Controller
 * View
-** Content Manager View
-** Client View
+  * Content Manager View
+  * Client View
 * Rendering
-** Set datasource template
-** Set datasource location
+  * Set datasource template
+  * Set datasource location
 * Add Rendering to Page Layout
 * Test and refine it
 
