@@ -1,8 +1,8 @@
 ## Services Container
 
 ### Services Container
-Project: Agency.Feature.Content
-Name: Main Container
+* Project: Agency.Feature.Services
+* Name: Services Container
 ![image](https://user-images.githubusercontent.com/407682/35920436-02cd8e0c-0bff-11e8-8862-94b5cb8a6cd2.png)
 
 ### Service
