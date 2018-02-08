@@ -1,6 +1,7 @@
 # Welcome to the Sitecore.Agency!
 
 Setup:
+* .Net Framework 4.6.2
 * Sitecore 8.2 Update 4
   * Sitename: agency
   * Host: agency.local
