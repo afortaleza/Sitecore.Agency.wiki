@@ -7,6 +7,10 @@ Setup:
   * Host: agency.local
   * Location: agency
 * Download git repository
+* Edit the following files
+  * /src/Project/Habitat/code/App_Config/Include/Project/z.Habitat.DevSettings.config
+  * /gulp-config.js
+  * /publishsettings.targets
 * npm install
 * gulp
 * /unicorn.aspx
